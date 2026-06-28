@@ -1,0 +1,2 @@
+org.springframework.context.ApplicationContextInitializer=\
+com.labo5.labo5.config.DotenvInitializer
